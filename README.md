@@ -9,6 +9,9 @@
   docker compose up -d
   ```
 
+  Use `docker ps` to find running instances
+  And `docker kill` or `docker rm -f`
+
 3. updating spimbot in your docker container
   
   The spimbot binary will be updated automatically when you open up a new terminal session, but if you wish to be extra safe, you can always run:
@@ -23,6 +26,8 @@
    `QtSpimbot -bot0 bots/part1.s -part1`
 
    `QtSpimbot -bot0 bots/part2.s -part2`
+
+    `QtSpimbot -bot0 bots/part2.s -bot1 bots/part2.s -run -maponly -largemap -exit_when_done -drawcycles 65536`
 
    `-drawcycles 100` for slower
    `-debug` for debug interrupts
